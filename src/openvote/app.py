@@ -4,7 +4,6 @@ from toga.style.pack import COLUMN, ROW
 import locale
 from mylocale import TR
 
-
 platform = toga.platform.current_platform
 
 
